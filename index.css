@@ -1,0 +1,199 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+  color: #222;
+  margin: 0;
+  padding: 0 1rem 3rem;
+}
+
+header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+}
+header h1 {
+  margin: 0 0 0.3rem;
+  color: #0b3d91;
+}
+header p {
+  color: #555;
+  margin: 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* API key box */
+.key-box {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+.key-box input {
+  padding: 0.3rem 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 160px;
+  max-width: 100%;
+}
+
+/* Date controls */
+.date-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.date-controls button {
+  padding: 0.5rem 0.9rem;
+  background: #0b3d91;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.date-controls button:hover {
+  background: #092e6e;
+}
+.date-controls input[type="date"] {
+  padding: 0.4rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Card that shows the picture */
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+.media-frame {
+  background: #000;
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.media-frame img,
+.media-frame iframe {
+  width: 100%;
+  display: block;
+  max-height: 450px;
+  object-fit: contain;
+  border: none;
+}
+.media-frame iframe { height: 400px; }
+
+.status-message {
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #666;
+}
+.status-message.error {
+  color: #b00020;
+}
+
+.card-body {
+  padding: 1.25rem 1.5rem;
+}
+.card-body .date-label {
+  font-size: 0.85rem;
+  color: #0b3d91;
+  font-weight: bold;
+}
+.card-body h2 {
+  margin: 0.25rem 0 0.75rem;
+  font-size: 1.3rem;
+}
+.card-body p.explanation {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.save-btn {
+  padding: 0.5rem 1rem;
+  background: #fff;
+  border: 2px solid #0b3d91;
+  color: #0b3d91;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.save-btn.saved {
+  background: #0b3d91;
+  color: #fff;
+}
+
+/* Favorites section */
+.favorites-section h2 {
+  font-size: 1.1rem;
+  border-bottom: 2px solid #0b3d91;
+  padding-bottom: 0.5rem;
+}
+.favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.favorite-item {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.favorite-item img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  display: block;
+}
+.favorite-item .fav-info {
+  padding: 0.4rem 0.5rem;
+  font-size: 0.75rem;
+}
+.favorite-item .fav-date {
+  color: #0b3d91;
+  font-weight: bold;
+}
+.empty-message {
+  color: #888;
+  font-style: italic;
+}
+
+/* ---- Responsive adjustments for small screens (phones) ---- */
+@media (max-width: 480px) {
+  header {
+    padding: 1.25rem 0.5rem 0.75rem;
+  }
+  header h1 {
+    font-size: 1.4rem;
+  }
+  header p {
+    font-size: 0.85rem;
+  }
+  .date-controls button {
+    padding: 0.5rem 0.7rem;
+    font-size: 0.9rem;
+  }
+  .card-body {
+    padding: 1rem;
+  }
+  .card-body h2 {
+    font-size: 1.1rem;
+  }
+  .favorites-grid {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+}

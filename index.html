@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NASA Astronomy Picture of the Day</title>
+<link rel="stylesheet" href="index.css">
+<link rel="icon" type="images/png" href="https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg">
+</head>
+<body>
+
+<header>
+  <h1>Astronomy Picture of the Day</h1>
+  <p>A simple viewer for NASA's daily space image</p>
+</header>
+
+<div class="container">
+
+  <!-- <div class="key-box">
+    API key:
+    <input type="text" id="apiKeyInput" value="34w19JWVxuaHZRoZVvcG7jXIMV9CldtMouzzxgaF">
+    (get your own free key at <a href="https://api.nasa.gov" target="_blank">api.nasa.gov</a>)
+  </div> -->
+
+  <div class="date-controls">
+    <button id="prevBtn">&laquo; Prev</button>
+    <input type="date" id="dateInput">
+    <button id="nextBtn">Next &raquo;</button>
+  </div>
+
+  <div class="card">
+    <div class="media-frame" id="mediaFrame">
+      <p class="status-message">Loading...</p>
+    </div>
+    <div class="card-body" id="cardBody" style="display:none;">
+      <div class="date-label" id="entryDate"></div>
+      <h2 id="entryTitle"></h2>
+      <p class="explanation" id="entryExplanation"></p>
+      <button class="save-btn" id="saveBtn">&#9733; Save to Favorites</button>
+    </div>
+  </div>
+
+  <div class="favorites-section">
+    <h2>My Favorites</h2>
+    <div id="favoritesContainer">
+      <p class="empty-message">No favorites saved yet.</p>
+    </div>
+  </div>
+
+</div>
+
+ <script src="index.js"></script>
+</body>
+</html>
